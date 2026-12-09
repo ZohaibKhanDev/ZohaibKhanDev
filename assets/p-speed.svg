@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" width="600" height="230" role="img" aria-label="Internet Speed Tester">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3ddc84"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-.5 0;.5 0;-.5 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="gs" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ddc84"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07130d"/><stop offset=".5" stop-color="#06080d"/><stop offset="1" stop-color="#120d24"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern><linearGradient id="pc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b3340"/><stop offset="1" stop-color="#0d2a1d"/></linearGradient><clipPath id="c"><rect width="600" height="230" rx="22"/></clipPath></defs>
+<style>.e{animation:f 5s ease-in-out infinite 0.0s;transform-box:fill-box;transform-origin:center}@keyframes f{50%{transform:translateY(-10px) rotate(-6deg) scale(1.06)}}
+.sh{animation:sh 4s linear infinite 0.0s}@keyframes sh{from{transform:translateX(-250px) skewX(-20deg)}to{transform:translateX(800px) skewX(-20deg)}}
+.r{transform-origin:500px 92px;animation:rt 20s linear infinite}@keyframes rt{to{transform:rotate(360deg)}}</style>
+<g clip-path="url(#c)">
+<rect width="600" height="230" fill="url(#pc)"/><rect width="600" height="230" fill="url(#grid)"/>
+<circle cx="520" cy="40" r="110" fill="#3ddc84" opacity=".12" filter="url(#blur)"/>
+<g class="r"><circle cx="500" cy="92" r="70" fill="none" stroke="#fff" stroke-opacity=".14" stroke-dasharray="3 6"/><circle cx="500" cy="22" r="4" fill="#3ddc84"/></g>
+<text class="e" x="500" y="112" text-anchor="middle" font-size="58">⚡</text>
+<text x="32" y="58" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="11" letter-spacing="2" fill="#3ddc84">01 · ANDROID APP</text>
+<text x="32" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#ffffff">Internet Speed Tester</text>
+<text font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" fill="#c3cad8"><tspan x="32" y="128">Real-time download, upload &amp; ping</tspan><tspan x="32" y="150">with animated speed gauges.</tspan></text>
+<rect x="32" y="176" width="69.19999999999999" height="26" rx="13" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/><text x="66.6" y="193" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9cfdc">Compose</text><rect x="109.19999999999999" y="176" width="92.0" height="26" rx="13" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/><text x="155.2" y="193" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9cfdc">Coroutines</text><rect x="209.2" y="176" width="46.4" height="26" rx="13" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".14"/><text x="232.39999999999998" y="193" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#c9cfdc">Flow</text>
+<rect class="sh" x="0" y="0" width="90" height="230" fill="#fff" opacity=".05"/>
+</g>
+<rect x=".5" y=".5" width="599" height="229" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".12"/>
+</svg>

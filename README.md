@@ -1,30 +1,40 @@
-<!-- ============================ HEADER ============================ -->
+<!-- ============================ HERO ============================ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:3DDC84&height=220&section=header&text=Muhammad%20Zohaib%20Imtiaz&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Android%20Developer%20%E2%80%A2%20Kotlin%20%E2%80%A2%20Jetpack%20Compose%20%E2%80%A2%20KMP&descAlignY=58&descSize=18&animation=fadeIn" alt="header" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/ZohaibKhanDev">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Zohaib+Imtiaz;Android+Developer+%7C+Kotlin+%26+Jetpack+Compose;Kotlin+Multiplatform+%26+Compose+Multiplatform;AdMob+%E2%80%A2+Firebase+%E2%80%A2+Remote+Config;Open+to+Remote+Opportunities+%F0%9F%8C%8D" alt="Typing SVG" />
+  <a href="https://zohaibkhandev.github.io">
+    <img src="./assets/hero.svg" width="100%" alt="Hi, I'm Zohaib. I build Android apps." />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/muhammad-zohaib-imtiaz-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:mzkhan9610@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://twitter.com/zohaibkhan6"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://instagram.com/zohaibkhan6"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://zohaibkhandev.github.io">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Muhammad+Zohaib+Imtiaz;Android+Developer+%7C+Kotlin+%26+Jetpack+Compose;Kotlin+Multiplatform+%26+Compose+Multiplatform;AdMob+%E2%80%A2+Firebase+%E2%80%A2+Remote+Config;%F0%9F%8C%90+Portfolio%3A+zohaibkhandev.github.io;Open+to+Remote+Opportunities+%F0%9F%8C%8D" alt="Typing SVG" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=zohaibkhandev&label=Profile%20Views&color=3DDC84&style=for-the-badge" alt="profile views" />
-  <a href="https://github.com/ZohaibKhanDev?tab=followers"><img src="https://img.shields.io/github/followers/ZohaibKhanDev?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="followers" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20Work-3DDC84?style=for-the-badge&logo=googlemaps&logoColor=white" alt="open to remote" />
+  <a href="https://zohaibkhandev.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-zohaibkhandev.github.io-3DDC84?style=for-the-badge&labelColor=06080d" alt="Portfolio" /></a>
+  <a href="https://zohaibkhandev.github.io/hire.html"><img src="https://img.shields.io/badge/💼_Hire_Me-Available-22d3ee?style=for-the-badge&labelColor=06080d" alt="Hire me" /></a>
+  <a href="https://zohaibkhandev.github.io/assets/Zohaib-Imtiaz-Android-Developer-CV.pdf"><img src="https://img.shields.io/badge/📄_Download-CV-8b5cf6?style=for-the-badge&labelColor=06080d" alt="Download CV" /></a>
 </p>
 
----
+<p align="center">
+  <a href="https://linkedin.com/in/muhammad-zohaib-imtiaz-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mzkhan9610@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://twitter.com/zohaibkhan6"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/zohaibkhan6"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
-## 👨‍💻 About Me
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=zohaibkhandev&label=Profile%20Views&color=3DDC84&style=flat-square" alt="profile views" />
+  <a href="https://github.com/ZohaibKhanDev?tab=followers"><img src="https://img.shields.io/github/followers/ZohaibKhanDev?label=Followers&style=flat-square&color=22d3ee&logo=github" alt="followers" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Remote%20Work-8b5cf6?style=flat-square&logo=googlemaps&logoColor=white" alt="open to remote" />
+  <img src="https://img.shields.io/badge/Night%20Shift-Available-3DDC84?style=flat-square&logo=clockify&logoColor=white" alt="night shift" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ============================ ABOUT ============================ -->
+<img src="./assets/t-about.svg" width="100%" alt="About me" />
 
 I'm an **Android Developer** who builds fast, clean and monetized apps with **Kotlin** and **Jetpack Compose**, and shares code across Android, iOS, Desktop and Web with **Kotlin Multiplatform**.
 
@@ -33,29 +43,21 @@ I'm an **Android Developer** who builds fast, clean and monetized apps with **Ko
 - 🌱 Learning advanced **Compose Multiplatform architecture** & performance tuning
 - 👯 Open to collaboration on **Android / KMP / CMP** projects
 - 💬 Ask me about **Jetpack Compose, Kotlin, Firebase, Clean Architecture**
+- 🌐 Portfolio: **[zohaibkhandev.github.io](https://zohaibkhandev.github.io)**
 - 📫 Reach me at **[mzkhan9610@gmail.com](mailto:mzkhan9610@gmail.com)**
 - ⚡ Fun fact: I've built **50+ Android apps** and repos here on GitHub
 
-```kotlin
-data class Developer(
-    val name: String = "Muhammad Zohaib Imtiaz",
-    val role: String = "Android Developer",
-    val location: String = "Pakistan 🇵🇰 (Remote)",
-    val languages: List<String> = listOf("Kotlin", "Java", "SQL"),
-    val ui: List<String> = listOf("Jetpack Compose", "Compose Multiplatform", "XML"),
-    val architecture: List<String> = listOf("MVVM", "Clean Architecture", "MVI"),
-    val monetization: List<String> = listOf("AdMob", "Firebase Remote Config", "UMP Consent"),
-    val currentlyLearning: String = "Advanced KMP & CMP",
-    val openToWork: Boolean = true
-)
-```
+<p align="center">
+  <img src="./assets/code.svg" width="760" alt="data class Developer" />
+</p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech Stack
+<!-- ============================ TECH STACK ============================ -->
+<img src="./assets/t-stack.svg" width="100%" alt="Tech stack" />
 
 <p align="center">
-  <a href="https://skillicons.dev">
+  <a href="https://zohaibkhandev.github.io/skills.html">
     <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,firebase,gcp,git,github,githubactions,gradle,figma,postman,mysql,sqlite,idea,vscode&perline=8" alt="skills" />
   </a>
 </p>
@@ -102,7 +104,7 @@ data class Developer(
 
 </details>
 
-<details open>
+<details>
 <summary><b>🧰 Tools</b></summary>
 <br />
 
@@ -115,63 +117,69 @@ data class Developer(
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured Projects
+<!-- ============================ SERVICES ============================ -->
+<img src="./assets/t-services.svg" width="100%" alt="Services" />
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ZohaibKhanDev/Internet-Speed-Tester">⚡ Internet Speed Tester</a></h3>
-      Real-time download, upload and ping testing with animated speed gauges and detailed metrics.
-      <br /><br />
-      <img src="https://img.shields.io/github/stars/ZohaibKhanDev/Internet-Speed-Tester?style=flat-square&color=3DDC84" />
-      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
-      <img src="https://img.shields.io/badge/Coroutines-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+    <td width="33%" valign="top"><h3>📱 Native Android Apps</h3>Kotlin + Jetpack Compose on MVVM &amp; Clean Architecture, ready to scale.</td>
+    <td width="33%" valign="top"><h3>💰 AdMob Monetization</h3>All ad formats, preloading, frequency capping and UMP consent.</td>
+    <td width="33%" valign="top"><h3>🔥 Firebase Integration</h3>Auth, Firestore, FCM, Remote Config, Analytics &amp; Crashlytics.</td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top"><h3>⚡ Performance &amp; Crashes</h3>Fix crashes, ANRs and leaks. Faster startup with Baseline Profiles.</td>
+    <td width="33%" valign="top"><h3>🚀 Play Store Release</h3>Listings, signing, policy compliance, in-app updates &amp; reviews.</td>
+    <td width="33%" valign="top"><h3>🔁 Refactor &amp; Migration</h3>Java/XML → Kotlin/Compose with Hilt, Coroutines and Flow.</td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="https://zohaibkhandev.github.io/services.html"><img src="https://img.shields.io/badge/See_all_services-→-3DDC84?style=for-the-badge&labelColor=06080d" alt="Services" /></a>
+  <a href="https://zohaibkhandev.github.io/estimator.html"><img src="https://img.shields.io/badge/🧮_Estimate_your_app-Free-22d3ee?style=for-the-badge&labelColor=06080d" alt="Estimator" /></a>
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ============================ PROJECTS ============================ -->
+<img src="./assets/t-projects.svg" width="100%" alt="Featured projects" />
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ZohaibKhanDev/Internet-Speed-Tester"><img src="./assets/p-speed.svg" width="100%" alt="Internet Speed Tester" /></a>
+      <br /><img src="https://img.shields.io/github/stars/ZohaibKhanDev/Internet-Speed-Tester?style=flat-square&color=3DDC84" alt="stars" />
+      <a href="https://zohaibkhandev.github.io/project.html?id=speed-test"><img src="https://img.shields.io/badge/Case_study-→-22d3ee?style=flat-square" alt="case study" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ZohaibKhanDev/Vpn">🛡️ VPN App</a></h3>
-      Compose-based VPN client built on Android's <code>VpnService</code> with custom connections and a clean UI.
-      <br /><br />
-      <img src="https://img.shields.io/github/stars/ZohaibKhanDev/Vpn?style=flat-square&color=3DDC84" />
-      <img src="https://img.shields.io/badge/VpnService-3DDC84?style=flat-square&logo=android&logoColor=white" />
-      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ZohaibKhanDev/Vpn"><img src="./assets/p-vpn.svg" width="100%" alt="VPN App" /></a>
+      <br /><img src="https://img.shields.io/github/stars/ZohaibKhanDev/Vpn?style=flat-square&color=3DDC84" alt="stars" />
+      <a href="https://zohaibkhandev.github.io/project.html?id=vpn"><img src="https://img.shields.io/badge/Case_study-→-22d3ee?style=flat-square" alt="case study" /></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ZohaibKhanDev/Bg-Remover">🖼️ Background Remover</a></h3>
-      AI-powered background removal with bitmap processing, background merging and export.
-      <br /><br />
-      <img src="https://img.shields.io/github/stars/ZohaibKhanDev/Bg-Remover?style=flat-square&color=3DDC84" />
-      <img src="https://img.shields.io/badge/AI%20%2F%20ML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
-      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ZohaibKhanDev/Bg-Remover"><img src="./assets/p-bg.svg" width="100%" alt="Background Remover" /></a>
+      <br /><img src="https://img.shields.io/github/stars/ZohaibKhanDev/Bg-Remover?style=flat-square&color=3DDC84" alt="stars" />
+      <a href="https://zohaibkhandev.github.io/project.html?id=bg-remover"><img src="https://img.shields.io/badge/Case_study-→-22d3ee?style=flat-square" alt="case study" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ZohaibKhanDev/Gemini">🤖 Gemini</a></h3>
-      All-in-one productivity hub combining task management with Google Gemini AI.
-      <br /><br />
-      <img src="https://img.shields.io/github/stars/ZohaibKhanDev/Gemini?style=flat-square&color=3DDC84" />
-      <img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ZohaibKhanDev/Gemini"><img src="./assets/p-gemini.svg" width="100%" alt="Gemini" /></a>
+      <br /><img src="https://img.shields.io/github/stars/ZohaibKhanDev/Gemini?style=flat-square&color=3DDC84" alt="stars" />
+      <a href="https://zohaibkhandev.github.io/project.html?id=gemini"><img src="https://img.shields.io/badge/Case_study-→-22d3ee?style=flat-square" alt="case study" /></a>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ZohaibKhanDev/Chatter_Box">💬 Chatter Box</a></h3>
-      Real-time chat app with instant messaging and voice features, powered by Firebase.
-      <br /><br />
-      <img src="https://img.shields.io/github/stars/ZohaibKhanDev/Chatter_Box?style=flat-square&color=3DDC84" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ZohaibKhanDev/Chatter_Box"><img src="./assets/p-chat.svg" width="100%" alt="Chatter Box" /></a>
+      <br /><img src="https://img.shields.io/github/stars/ZohaibKhanDev/Chatter_Box?style=flat-square&color=3DDC84" alt="stars" />
+      <a href="https://zohaibkhandev.github.io/project.html?id=chatter-box"><img src="https://img.shields.io/badge/Case_study-→-22d3ee?style=flat-square" alt="case study" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ZohaibKhanDev/Weather_App">🌦️ WeatherWise</a></h3>
-      Accurate forecasts with real-time updates, detailed daily views and custom weather alerts.
-      <br /><br />
-      <img src="https://img.shields.io/github/stars/ZohaibKhanDev/Weather_App?style=flat-square&color=3DDC84" />
-      <img src="https://img.shields.io/badge/REST%20API-0e75b6?style=flat-square" />
-      <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" />
+    <td width="50%" valign="top" align="center">
+      <a href="https://github.com/ZohaibKhanDev/Weather_App"><img src="./assets/p-weather.svg" width="100%" alt="WeatherWise" /></a>
+      <br /><img src="https://img.shields.io/github/stars/ZohaibKhanDev/Weather_App?style=flat-square&color=3DDC84" alt="stars" />
+      <a href="https://zohaibkhandev.github.io/project.html?id=weather"><img src="https://img.shields.io/badge/Case_study-→-22d3ee?style=flat-square" alt="case study" /></a>
     </td>
   </tr>
 </table>
@@ -197,9 +205,16 @@ data class Developer(
 
 </details>
 
----
+<p align="center">
+  <a href="https://zohaibkhandev.github.io">
+    <img src="./assets/portfolio.svg" width="100%" alt="Visit my portfolio website: zohaibkhandev.github.io" />
+  </a>
+</p>
 
-## 📊 GitHub Analytics
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<!-- ============================ STATS ============================ -->
+<img src="./assets/t-stats.svg" width="100%" alt="GitHub analytics" />
 
 <p align="center">
   <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details" />
@@ -216,12 +231,11 @@ data class Developer(
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=zohaibkhandev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=zohaibkhandev&theme=tokyonight&hide_border=true&ring=3DDC84&fire=22d3ee&currStreakLabel=3DDC84" alt="GitHub streak" />
 </p>
 
----
-
-## 🐍 Contribution Snake
+<!-- ============================ SNAKE ============================ -->
+<img src="./assets/t-snake.svg" width="100%" alt="Contribution snake" />
 
 <p align="center">
   <picture>
@@ -231,12 +245,19 @@ data class Developer(
   </picture>
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## ✨ Quote I Believe In
+<!-- ============================ CONTACT ============================ -->
+<img src="./assets/t-contact.svg" width="100%" alt="Let's work together" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=2500&color=3DDC84&center=true&vCenter=true&width=600&lines=%22Build+once.+Scale+everywhere.+Quality+always.%22" alt="quote" />
+  Have a project or a role in mind? Companies and clients are welcome. I usually reply within a few hours.
+</p>
+
+<p align="center">
+  <a href="https://zohaibkhandev.github.io/contact.html"><img src="https://img.shields.io/badge/✉️_Start_a_project-3DDC84?style=for-the-badge&labelColor=06080d" alt="Start a project" /></a>
+  <a href="https://zohaibkhandev.github.io/hire.html"><img src="https://img.shields.io/badge/🏢_Hiring%3F_Schedule_an_interview-22d3ee?style=for-the-badge&labelColor=06080d" alt="Hire" /></a>
+  <a href="https://zohaibkhandev.github.io/resume.html"><img src="https://img.shields.io/badge/📄_View_resume-8b5cf6?style=for-the-badge&labelColor=06080d" alt="Resume" /></a>
 </p>
 
 <p align="center">
@@ -245,5 +266,5 @@ data class Developer(
 
 <!-- ============================ FOOTER ============================ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,50:203a43,100:0f2027&height=120&section=footer" alt="footer" width="100%" />
+  <a href="https://zohaibkhandev.github.io"><img src="./assets/footer.svg" width="100%" alt="Let's build." /></a>
 </p>
