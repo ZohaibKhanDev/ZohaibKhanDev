@@ -283,3 +283,35 @@ I'm an **Android Developer** who builds fast, clean and monetized apps with **Ko
 <p align="center">
   <a href="https://zohaibkhandev.github.io"><img src="./assets/footer.svg" width="100%" alt="Let's build." /></a>
 </p>
+<!--v2-->
+
+
+<!-- ================= THEME OVERHAUL v2 SHOWCASE ================= -->
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:3DDC84,50:22d3ee,100:8b5cf6&text=Theme%20Overhaul%20v2&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Android%20%7C%20Kotlin%20%7C%20Jetpack%20Compose%20%7C%20KMP&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Animated gradient banner" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=3DDC84&center=true&vCenter=true&width=720&lines=Building+fast%2C+clean+Android+apps;Kotlin+%2B+Jetpack+Compose+%2B+KMP;Firebase+%2B+AdMob+monetization;Open+to+remote+roles+%F0%9F%9A%80" alt="Typing animation" /></p>
+<p align="center"><a href="https://github.com/ZohaibKhanDev?tab=followers"><img src="https://img.shields.io/github/followers/ZohaibKhanDev?label=Followers&style=for-the-badge&color=3DDC84&logo=github" alt="Followers" /></a> <a href="https://github.com/ZohaibKhanDev?tab=repositories"><img src="https://img.shields.io/github/stars/ZohaibKhanDev?label=Total%20Stars&style=for-the-badge&color=8b5cf6&logo=github" alt="Stars" /></a> <img src="https://komarev.com/ghpvc/?username=ZohaibKhanDev&label=Profile%20Views&color=22d3ee&style=for-the-badge" alt="Profile views" /></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,firebase,git,github,gradle,sqlite,figma,vscode&theme=dark&perline=10" alt="Tech icons" /></p>
+
+## 📈 Activity Graph
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=ZohaibKhanDev&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Activity graph" /></p>
+
+## 📊 Stats · Streak · Top Languages
+<p align="center"><img height="180" src="https://github-readme-stats.vercel.app/api?username=ZohaibKhanDev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" /> <img height="180" src="https://streak-stats.demolab.com/?user=ZohaibKhanDev&theme=tokyonight&hide_border=true" alt="GitHub streak" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ZohaibKhanDev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" /></p>
+
+## 🐍 Contribution Snake
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZohaibKhanDev/ZohaibKhanDev/output/github-snake-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZohaibKhanDev/ZohaibKhanDev/output/github-snake.svg" /><img alt="github contribution snake" src="https://raw.githubusercontent.com/ZohaibKhanDev/ZohaibKhanDev/output/github-snake.svg" /></picture></p>
+
+## 🚀 Featured Project Cards
+| Project | Focus | Link |
+|---|---|---|
+| 📶 Internet Speed Tester | Network speed testing | [Portfolio](https://zohaibkhandev.github.io) |
+| 🛡️ VPN App | Secure connectivity | [Portfolio](https://zohaibkhandev.github.io) |
+| 🖼️ Background Remover | Image editing | [Portfolio](https://zohaibkhandev.github.io) |
+| 🤖 Gemini | AI-powered Android | [Portfolio](https://zohaibkhandev.github.io) |
+| 💬 Chatter Box | Messaging | [Portfolio](https://zohaibkhandev.github.io) |
+| 🌦️ WeatherWise | Weather forecasts | [Portfolio](https://zohaibkhandev.github.io) |
+
+## 🏆 Achievements & Socials
+<p align="center"><img src="https://img.shields.io/badge/Starstruck-⭐-3DDC84?style=for-the-badge" alt="Starstruck" /> <img src="https://img.shields.io/badge/Pull%20Shark-x2-22d3ee?style=for-the-badge" alt="Pull Shark" /> <img src="https://img.shields.io/badge/Quickdraw-⚡-8b5cf6?style=for-the-badge" alt="Quickdraw" /> <img src="https://img.shields.io/badge/YOLO-🚀-f59e0b?style=for-the-badge" alt="YOLO" /></p>
+<p align="center"><a href="https://zohaibkhandev.github.io"><img src="https://img.shields.io/badge/Portfolio-3DDC84?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/muhammad-zohaib-imtiaz-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="mailto:mzkhan9610@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a> <a href="https://www.youtube.com/@ToonCortexTV"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:8b5cf6,50:22d3ee,100:3DDC84&section=footer&animation=fadeIn" width="100%" alt="Footer wave" /></p>
