@@ -13,13 +13,16 @@
 
 <p align="center">
   <a href="https://zohaibkhandev.github.io"><img src="https://img.shields.io/badge/🌐_Portfolio-zohaibkhandev.github.io-3DDC84?style=for-the-badge&labelColor=06080d" alt="Portfolio" /></a>
-  <a href="https://zohaibkhandev.github.io/hire.html"><img src="https://img.shields.io/badge/💼_Hire_Me-Available-22d3ee?style=for-the-badge&labelColor=06080d" alt="Hire me" /></a>
+  <a href="https://zohaibkhandev.github.io/hire.html"><img   src="https://img.shields.io/badge/💼_Hire_Me-Available-22d3ee?style=for-the-badge&labelColor=06080d" alt="Hire me" /></a>
   <a href="https://zohaibkhandev.github.io/assets/Zohaib-Imtiaz-Android-Developer-CV.pdf"><img src="https://img.shields.io/badge/📄_Download-CV-8b5cf6?style=for-the-badge&labelColor=06080d" alt="Download CV" /></a>
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/muhammad-zohaib-imtiaz-dev"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:mzkhan9610@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+
+  <a href="https://www.youtube.com/@ToonCortexTV"><img src="https://img.shields.io/badge/YouTube-Toon%20CortexTV-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Toon CortexTV" /></a>
+  <a href="https://www.tiktok.com/@nocanbeath.ne"><img src="https://img.shields.io/badge/TikTok-Toon%20Cortex%20Urdu-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok Toon Cortex Urdu" /></a>
   <a href="https://twitter.com/zohaibkhan6"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/zohaibkhan6"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
@@ -47,6 +50,17 @@ I'm an **Android Developer** who builds fast, clean and monetized apps with **Ko
 - 📫 Reach me at **[mzkhan9610@gmail.com](mailto:mzkhan9610@gmail.com)**
 - ⚡ Fun fact: I've built **50+ Android apps** and repos here on GitHub
 
+- 📍 Based in **Muzaffargarh, Pakistan** · **3+ years** of Android experience · **Open to remote roles**
+
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Starstruck-36%20Stars-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Starstruck" />
+  <img src="https://img.shields.io/badge/Pull%20Shark-x2-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark x2" />
+  <img src="https://img.shields.io/badge/Quickdraw-GitHub-3DDC84?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw" />
+  <img src="https://img.shields.io/badge/YOLO-GitHub-E4405F?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Pair%20Extraordinaire-GitHub-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="Pair Extraordinaire" />
+</p>
 <p align="center">
   <img src="./assets/code.svg" width="760" alt="data class Developer" />
 </p>
@@ -68,6 +82,7 @@ I'm an **Android Developer** who builds fast, clean and monetized apps with **Ko
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![KMP](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-000000?style=for-the-badge&logo=jetbrains&logoColor=white)
